@@ -4,7 +4,7 @@ cask "padflow" do
 
   url "https://github.com/rajadityaaa23/PadFlow/releases/download/v#{version}/PadFlow-#{version}-arm64.dmg"
   name "PadFlow"
-  desc "Local macOS menu bar utility that turns trackpad edges into controls"
+  desc "Local menu bar utility that turns trackpad edges into controls"
   homepage "https://github.com/rajadityaaa23/PadFlow"
 
   livecheck do
@@ -17,9 +17,7 @@ cask "padflow" do
 
   app "PadFlow.app"
 
-  zap trash: [
-    "~/Library/Preferences/local.padflow.plist",
-  ]
+  zap trash: "~/Library/Preferences/local.padflow.plist"
 
   caveats <<~EOS
     PadFlow uses a local self-signed certificate rather than a paid Apple Developer ID.

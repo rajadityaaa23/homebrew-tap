@@ -6,7 +6,7 @@ Personal Homebrew tap for macOS applications by [@rajadityaaa23](https://github.
 
 | Cask | Description | Install |
 |---|---|---|
-| [PadFlow](https://github.com/rajadityaaa23/PadFlow) | Local macOS menu bar utility that turns trackpad edges into controls | `brew install --cask rajadityaaa23/tap/padflow` |
+| [PadFlow](https://github.com/rajadityaaa23/PadFlow) | Local menu bar utility that turns trackpad edges into controls | `brew install --cask rajadityaaa23/tap/padflow` |
 
 ## Usage
 
