@@ -1,6 +1,6 @@
 cask "padflow" do
-  version "1.0.0"
-  sha256 "3d8584899b2b1d97a22376e5cb9c1cd31ca1620d5d15296cde1397153676af7c"
+  version "1.0.1"
+  sha256 "5cc2091e255ff8b168db05442b867ecea286ff5455b1ff0907cb2c270c75cf24"
 
   url "https://github.com/rajadityaaa23/PadFlow/releases/download/v#{version}/PadFlow-#{version}-arm64.dmg"
   name "PadFlow"
